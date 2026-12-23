@@ -1,0 +1,6 @@
+{
+  "name": "SI-APPEG RSUD Cicalengka",
+  "description": "Sistem Informasi Assessment Pegawai RSUD Cicalengka Kabupaten Bandung Tahun 2027 — Assessment Tahunan, Pemetaan Kompetensi, Pemutakhiran Dokumen, Evaluasi Kinerja, Pakta Integritas, dan Indikator Mutu Kepegawaian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
